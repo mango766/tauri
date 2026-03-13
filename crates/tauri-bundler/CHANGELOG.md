@@ -1,5 +1,15 @@
 # Changelog
 
+## \[2.8.2]
+
+### Bug Fixes
+
+- [`c8d7003b2`](https://www.github.com/tauri-apps/tauri/commit/c8d7003b23657019a547fd7cdf3164834a28849a) ([#15102](https://www.github.com/tauri-apps/tauri/pull/15102) by [@ShaunSHamilton](https://www.github.com/tauri-apps/tauri/../../ShaunSHamilton)) Correct GitHub Release URL path for Linux i686 tooling.
+
+### Dependencies
+
+- Upgraded to `tauri-macos-sign@2.3.4`
+
 ## \[2.8.1]
 
 ### Bug Fixes
